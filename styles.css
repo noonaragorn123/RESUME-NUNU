@@ -1,0 +1,148 @@
+body {
+    background-color: #EAE0CF;
+    padding-top: 80px;
+}
+
+
+.Droplogo1, .Droplogo2, .Droplogo3 {
+    height: 50px;
+    width: 50px;
+}
+
+
+.BGprofile {
+    background-color: #213448;
+    width: 90%;
+    max-width: 1200px;
+    height: auto;      
+    margin: 20px auto; 
+    border-radius: 15px;
+    padding: 20px;
+    overflow: hidden;
+}
+
+.Profile {
+    display: flex;
+    flex-wrap: wrap;     
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+}
+
+.Profile .Phap {
+    border-radius: 50%;
+    width: 300px;
+    height: 300px;
+    max-width: 100%; 
+    height: auto;
+    object-fit: cover;
+}
+
+.BGProfileText {
+    background-color: #547792;
+    width: 100%;
+    max-width: 800px;
+    min-height: 300px; 
+    height: auto;      
+    border-radius: 15px;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+
+.name {
+    color: #e0e6e9;
+    text-align: center;
+    font-size: clamp(30px, 5vw, 60px); 
+    margin-top: 10px;
+    word-wrap: break-word;
+}
+
+.ET {
+    color: #e0e6e9;
+    font-size: clamp(18px, 3vw, 25px);
+    text-align: center;
+    margin-top: 10px;
+}
+
+em {
+    color: #e0e6e9;
+    font-size: clamp(16px, 2.5vw, 25px);
+    display: block; 
+    text-align: center;
+}
+
+.LinkPIM {
+    color: #e0e6e9;
+    font-size: 15px;
+    text-decoration: none;
+    display: block;
+    text-align: center;
+    margin-top: 10px;
+}
+
+
+.BGaboutme, .BGSkill, .contractBG {
+    background-color: #213448;
+    width: 145px;
+    height: 50px;
+    margin: 20px auto 10px auto; 
+    border-radius: 15px;
+    text-align: center;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.contractBG {
+    background-color: #002e5f;
+}
+
+.aboutme, .skill, .ConT {
+    font-size: 25px;
+    color: #e0e6e9;
+    margin: 0;
+    padding: 0;
+}
+
+
+.TxtBG {
+    background-color: #547792;
+    width: 90%;
+    max-width: 1000px;
+    height: auto;
+    margin: 10px auto;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.contractBG2 {
+    background-color: #002e5f;
+    width: 90%;
+    max-width: 500px;
+    height: auto;
+    margin: 10px auto;
+    border-radius: 15px;
+    padding: 20px;
+}
+
+.TextAB {
+    font-size: 18px;
+    color: azure;
+    margin: 0;
+    word-wrap: break-word;
+}
+
+.mayuri {
+    border-radius: 50%;
+    width: 20px;
+    height: 20px;
+    vertical-align: middle;
+}
+
+
+.text-center {
+    text-align: center;
+}
